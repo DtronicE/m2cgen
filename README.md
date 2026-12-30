@@ -120,6 +120,11 @@ public class Model {
 
 **You can find more examples of generated code for different models/languages [here](https://github.com/BayesWitnesses/m2cgen/tree/master/generated_code_examples).**
 
+For a complete Python-training + native-C inference demo for Linux embedded boards,
+see [TreeSprint](examples/treesprint). It trains a Random Forest sensor-fault
+classifier, uses m2cgen to export C code, and validates generated C predictions
+against Python.
+
 ## CLI
 
 `m2cgen` can be used as a CLI tool to generate code using serialized model objects (pickle protocol):
